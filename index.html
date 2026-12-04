@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>My First Web App</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f0f4f8;
+            padding: 50px 20px;
+        }
+
+        .card {
+            background: white;
+            max-width: 400px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px #0002;
+        }
+
+        #count {
+            font-size: 80px;
+            color: #2563eb;
+            margin: 30px;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 12px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 10px;
+            background: #2563eb;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>My First Web App</h1>
+        <p>GitHub Pages Test</p>
+
+        <div id="count">0</div>
+
+        <button onclick="change(-1)">-</button>
+        <button onclick="reset()">Reset</button>
+        <button onclick="change(1)">+</button>
+    </div>
+
+    <script>
+        let count = 0;
+
+        function change(value) {
+            count += value;
+            document.getElementById("count")
+                    .textContent = count;
+        }
+
+        function reset() {
+            count = 0;
+            document.getElementById("count")
+                    .textContent = count;
+        }
+    </script>
+</body>
+</html>
